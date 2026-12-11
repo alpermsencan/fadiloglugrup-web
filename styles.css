@@ -1582,6 +1582,9 @@ textarea {
   }
 
   .filter-tabs {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
@@ -1717,10 +1720,11 @@ textarea {
   }
 
   .footer-bottom {
-    padding-top: 0.85rem;
-    font-size: 0.74rem;
-    justify-content: center;
-    text-align: center;
+    padding-top: 0.75rem;
+    padding-right: 3.25rem;
+    font-size: 0.72rem;
+    justify-content: flex-start;
+    text-align: left;
   }
 
   /* Modal on Mobile */
