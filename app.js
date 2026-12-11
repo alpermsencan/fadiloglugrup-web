@@ -565,38 +565,60 @@
     });
   }
 
-  /* ---------- 6. CORPORATE QUOTE FORM -> WHATSAPP ---------- */
+  /* ---------- 6. CORPORATE QUOTE FORM -> WHATSAPP & EMAIL ---------- */
   const quoteForm = document.getElementById('quoteForm');
   const formFeedback = document.getElementById('formFeedback');
+  const sendEmailQuoteBtn = document.getElementById('sendEmailQuoteBtn');
+  const CONTACT_EMAIL = 'info@fadiloglugrup.com';
+
+  function collectQuoteData() {
+    const name = document.getElementById('fName').value.trim();
+    const company = document.getElementById('fCompany').value.trim();
+    const phone = document.getElementById('fPhone').value.trim();
+    const category = document.getElementById('fCategory').value;
+    const message = document.getElementById('fMessage').value.trim();
+
+    if (!name || !phone || !message) {
+      formFeedback.textContent = 'Lütfen Ad Soyad, Telefon ve Talep Detayları alanlarını eksiksiz doldurun.';
+      formFeedback.classList.add('is-visible');
+      return null;
+    }
+
+    const lines = [
+      'Merhaba Fadiloğlu Grup, web sitenizden kurumsal teklif talebi gönderiyorum:',
+      `• Ad Soyad: ${name}`,
+      company ? `• Firma: ${company}` : null,
+      `• Telefon: ${phone}`,
+      `• İlgilenilen Alan: ${category}`,
+      `• Detay: ${message}`,
+    ].filter(Boolean);
+
+    return { name, company, phone, category, message, body: lines.join('\n') };
+  }
 
   if (quoteForm) {
     quoteForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('fName').value.trim();
-      const company = document.getElementById('fCompany').value.trim();
-      const phone = document.getElementById('fPhone').value.trim();
-      const category = document.getElementById('fCategory').value;
-      const message = document.getElementById('fMessage').value.trim();
+      const data = collectQuoteData();
+      if (!data) return;
 
-      if (!name || !phone || !message) {
-        formFeedback.textContent = 'Lütfen Ad Soyad, Telefon ve Talep Detayları alanlarını eksiksiz doldurun.';
-        formFeedback.classList.add('is-visible');
-        return;
-      }
-
-      const lines = [
-        'Merhaba Fadıloğlu Grup, web sitenizden kurumsal teklif talebi gönderiyorum:',
-        `• Ad Soyad: ${name}`,
-        company ? `• Firma: ${company}` : null,
-        `• Telefon: ${phone}`,
-        `• İlgilenilen Alan: ${category}`,
-        `• Detay: ${message}`,
-      ].filter(Boolean);
-
-      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(data.body)}`;
       formFeedback.innerHTML = `Talebiniz hazırlandı. WhatsApp penceresi açılmazsa <a href="${waUrl}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:600;">buraya tıklayarak</a> doğrudan gönderebilirsiniz.`;
       formFeedback.classList.add('is-visible');
       window.open(waUrl, '_blank', 'noopener');
+    });
+  }
+
+  if (sendEmailQuoteBtn) {
+    sendEmailQuoteBtn.addEventListener('click', () => {
+      const data = collectQuoteData();
+      if (!data) return;
+
+      const subject = `Kurumsal Teklif Talebi — ${data.category}${data.company ? ` (${data.company})` : ''}`;
+      const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(data.body)}`;
+      formFeedback.innerHTML = `E-posta taslağınız <strong>${CONTACT_EMAIL}</strong> için hazırlandı. E-posta uygulamanız açılmazsa <a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;">buraya tıklayarak</a> gönderebilirsiniz.`;
+      formFeedback.classList.add('is-visible');
+      window.location.href = mailtoUrl;
     });
   }
 

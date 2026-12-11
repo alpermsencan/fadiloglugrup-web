@@ -339,20 +339,25 @@
                   <a class="contact-item__value" href="mailto:info@fadiloglugrup.com">info@fadiloglugrup.com</a>
                 </div>
                 <div>
-                  <span class="contact-item__label">Web</span>
-                  <a class="contact-item__value" href="https://fadiloglugrup.com">fadiloglugrup.com</a>
+                  <span class="contact-item__label">Web Sitesi</span>
+                  <a class="contact-item__value" href="https://fadiloglugrup.com" target="_blank" rel="noopener">www.fadiloglugrup.com</a>
                 </div>
               </div>
             </div>
 
-            <a class="btn btn--whatsapp" href="https://wa.me/905325196649?text=Merhaba%2C%20Fadilo%C4%9Flu%20Grup%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener">
-              WhatsApp’tan Mesaj Gönder
-            </a>
+            <div style="display: flex; flex-direction: column; gap: 0.7rem;">
+              <a class="btn btn--whatsapp" href="https://wa.me/905325196649?text=Merhaba%2C%20Fadilo%C4%9Flu%20Grup%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener">
+                WhatsApp’tan Mesaj Gönder
+              </a>
+              <a class="btn btn--ghost-dark" href="mailto:info@fadiloglugrup.com?subject=Kurumsal%20Teklif%20Talebi">
+                E-posta Gönder (info@fadiloglugrup.com)
+              </a>
+            </div>
           </div>
 
           <form class="quote-form" id="quoteForm" novalidate>
             <h3 class="quote-form__title">Kurumsal Teklif Formu</h3>
-            <p class="quote-form__sub">Formu doldurun, talebinizi tek tıkla WhatsApp üzerinden ekibimize iletelim.</p>
+            <p class="quote-form__sub">Formu doldurun; talebinizi WhatsApp veya <strong>info@fadiloglugrup.com</strong> e-posta adresimiz üzerinden ekibimize iletin.</p>
 
             <div class="form-row">
               <div class="form-group">
@@ -388,7 +393,8 @@
             </div>
 
             <div class="form-actions">
-              <button class="btn btn--navy" type="submit">WhatsApp ile Teklif Gönder</button>
+              <button class="btn btn--navy" type="submit">WhatsApp ile Gönder</button>
+              <button class="btn btn--gold" id="sendEmailQuoteBtn" type="button">E-posta ile Gönder</button>
               <a class="btn btn--outline-light" href="tel:+905325196649">Hemen Ara</a>
             </div>
 
