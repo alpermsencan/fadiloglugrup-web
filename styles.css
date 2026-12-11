@@ -1440,65 +1440,97 @@ textarea {
   }
 
   .hero {
-    padding: calc(64px + 1.5rem) 0 2.25rem;
+    padding: calc(64px + 1.1rem) 0 1.6rem;
   }
 
   .hero__grid {
-    gap: 1.75rem;
+    gap: 1.25rem;
+  }
+
+  .hero__kicker {
+    font-size: 0.76rem;
+    margin-bottom: 0.65rem;
   }
 
   .hero__title {
-    font-size: 1.85rem;
-    margin-bottom: 0.85rem;
+    font-size: 1.6rem;
+    line-height: 1.14;
+    margin-bottom: 0.65rem;
   }
 
   .hero__lead {
-    font-size: 0.96rem;
-    margin-bottom: 1.35rem;
+    font-size: 0.88rem;
+    line-height: 1.52;
+    margin-bottom: 1rem;
   }
 
   .hero__actions {
-    margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .hero__actions .btn {
+    padding: 0.62rem 0.65rem;
+    font-size: 0.76rem;
+    white-space: nowrap;
   }
 
   .hero__stats {
-    gap: 0.75rem;
-    padding-top: 1.15rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    padding-top: 0.9rem;
   }
 
   .hero-stat__val {
-    font-size: 1rem;
+    font-size: 0.82rem;
+    line-height: 1.2;
+    white-space: nowrap;
   }
 
   .hero-stat__lbl {
-    font-size: 0.74rem;
-    line-height: 1.3;
+    font-size: 0.68rem;
+    line-height: 1.25;
+    margin-top: 3px;
   }
 
-  /* Prevent hero mosaic image cropping on mobile */
+  /* Hero mosaic on mobile: full uncropped 1:1 image with label cleanly BELOW (never covering image) */
   .hero-mosaic {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: auto;
-    gap: 0.6rem;
+    gap: 0.55rem;
+  }
+
+  .mosaic-card {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
   }
 
   .mosaic-card--tall,
   .mosaic-card--sq {
     grid-row: auto;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: auto;
   }
 
   .mosaic-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
     object-fit: contain;
     background-color: var(--navy-950);
   }
 
   .mosaic-card__label {
-    padding: 0.45rem 0.55rem;
+    position: static;
+    padding: 0.42rem 0.45rem;
+    justify-content: center;
+    text-align: center;
   }
 
   .mosaic-card__title {
-    font-size: 0.74rem;
+    font-size: 0.7rem;
     line-height: 1.2;
   }
 
@@ -1507,42 +1539,72 @@ textarea {
   }
 
   .section {
-    padding-block: 2.75rem;
+    padding-block: 2rem;
   }
 
   .section-head {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.15rem;
   }
 
   .section-head--split {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1rem;
+    gap: 0.65rem;
   }
 
   .section-title {
-    font-size: 1.6rem;
+    font-size: 1.45rem;
   }
 
+  .section-lead {
+    font-size: 0.88rem;
+    margin-top: 0.4rem;
+  }
+
+  /* Compact Biz Kimiz on Mobile */
   .about-grid {
-    gap: 1.75rem;
+    gap: 1.1rem;
+  }
+
+  .about-visual {
+    gap: 0.65rem;
+  }
+
+  .about-quote-card {
+    padding: 0.7rem 0.95rem;
+  }
+
+  .about-quote-card blockquote {
+    font-size: 1.12rem;
+    line-height: 1.25;
   }
 
   .about-copy p {
-    font-size: 0.96rem;
-    line-height: 1.65;
-    margin-bottom: 0.9rem;
+    font-size: 0.88rem;
+    line-height: 1.52;
+    margin-bottom: 0.6rem;
   }
 
   .about-copy p:first-child {
-    font-size: 1.02rem;
+    font-size: 0.94rem;
   }
 
   .about-pillars {
-    grid-template-columns: 1fr;
-    gap: 0.9rem;
-    margin-top: 1.25rem;
-    padding-top: 1.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+  }
+
+  .pillar-item__title {
+    font-size: 0.78rem;
+    line-height: 1.2;
+    margin-bottom: 0.2rem;
+  }
+
+  .pillar-item__desc {
+    font-size: 0.7rem;
+    line-height: 1.35;
   }
 
   /* Sector cards: uncropped full visuals on mobile */
