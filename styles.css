@@ -1145,6 +1145,47 @@ textarea {
   display: block;
 }
 
+/* Interactive Google Maps Location Card */
+.map-card {
+  margin-top: 2.25rem;
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.map-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.75rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.map-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.2rem;
+}
+
+.map-card__address {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.map-card__frame {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  display: block;
+}
+
 /* ==========================================================================
    FOOTER
    ========================================================================== */
