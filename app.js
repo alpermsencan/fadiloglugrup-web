@@ -468,6 +468,16 @@
   const filterTabs = document.querySelectorAll('#filterTabs .filter-tab');
   const searchInput = document.getElementById('catalogSearchInput');
 
+  const PAGE_SCOPES = {
+    workwear: ['is-elbiseleri', 'medikal', 'is-guvenligi'],
+    'yangin-guvenligi': ['yangin-guvenligi'],
+    'kamera-sistemleri': ['kamera-sistemleri'],
+    all: ['is-elbiseleri', 'medikal', 'is-guvenligi', 'yangin-guvenligi', 'kamera-sistemleri'],
+  };
+
+  const pageScope = productGrid ? (productGrid.dataset.scope || 'all') : 'all';
+  const allowedCategories = PAGE_SCOPES[pageScope] || PAGE_SCOPES.all;
+
   let activeCategory = 'all';
   let searchQuery = '';
 
@@ -483,8 +493,10 @@
   }
 
   function renderProducts() {
+    if (!productGrid) return;
     const q = normalizeTr(searchQuery.trim());
     const filtered = PRODUCTS.filter((p) => {
+      if (!allowedCategories.includes(p.category)) return false;
       const catOk = activeCategory === 'all' || p.category === activeCategory;
       if (!catOk) return false;
       if (!q) return true;
@@ -492,8 +504,18 @@
       return haystack.includes(q);
     });
 
-    const catText = activeCategory === 'all' ? 'Tüm Kategoriler' : CATEGORY_LABELS[activeCategory];
-    catalogMeta.textContent = `${catText} • ${filtered.length} ürün gösteriliyor`;
+    if (catalogMeta) {
+      const scopeLabel =
+        pageScope === 'workwear'
+          ? 'İş Elbiseleri, Medikal & KKD'
+          : pageScope === 'yangin-guvenligi'
+            ? 'Yangın Güvenliği'
+            : pageScope === 'kamera-sistemleri'
+              ? 'Kamera Sistemleri'
+              : 'Tüm Kategoriler';
+      const catText = activeCategory === 'all' ? scopeLabel : CATEGORY_LABELS[activeCategory];
+      catalogMeta.textContent = `${catText} • ${filtered.length} ürün gösteriliyor`;
+    }
 
     if (filtered.length === 0) {
       productGrid.innerHTML = `
@@ -507,7 +529,7 @@
         resetBtn.addEventListener('click', () => {
           activeCategory = 'all';
           searchQuery = '';
-          searchInput.value = '';
+          if (searchInput) searchInput.value = '';
           updateFilterUI();
           renderProducts();
         });
@@ -618,20 +640,22 @@
     document.body.style.overflow = '';
   }
 
-  productGrid.addEventListener('click', (e) => {
-    const card = e.target.closest('.product-card');
-    if (card) openProductModal(card.dataset.sku);
-  });
-
-  productGrid.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' || e.key === ' ') {
+  if (productGrid) {
+    productGrid.addEventListener('click', (e) => {
       const card = e.target.closest('.product-card');
-      if (card) {
-        e.preventDefault();
-        openProductModal(card.dataset.sku);
+      if (card) openProductModal(card.dataset.sku);
+    });
+
+    productGrid.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const card = e.target.closest('.product-card');
+        if (card) {
+          e.preventDefault();
+          openProductModal(card.dataset.sku);
+        }
       }
-    }
-  });
+    });
+  }
 
   if (modalClose) modalClose.addEventListener('click', closeProductModal);
   if (modal) {
@@ -639,29 +663,46 @@
       if (e.target === modal) closeProductModal();
     });
   }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
-      closeProductModal();
+
+  /* ---------- 5. HİZMETLERİMİZ DROPDOWN MENU (DESKTOP & MOBILE) ---------- */
+  const dropdowns = document.querySelectorAll('.nav-dropdown');
+  dropdowns.forEach((dd) => {
+    const trigger = dd.querySelector('.nav-dropdown__trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const willOpen = !dd.classList.contains('is-open');
+      dropdowns.forEach((other) => {
+        other.classList.remove('is-open');
+        const t = other.querySelector('.nav-dropdown__trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
+      dd.classList.toggle('is-open', willOpen);
+      trigger.setAttribute('aria-expanded', String(willOpen));
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-dropdown')) {
+      dropdowns.forEach((dd) => {
+        dd.classList.remove('is-open');
+        const t = dd.querySelector('.nav-dropdown__trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
     }
   });
 
-  /* ---------- 5. MOBILE NAVIGATION ---------- */
-  const menuToggle = document.getElementById('menuToggle');
-  const siteNav = document.getElementById('siteNav');
-
-  if (menuToggle && siteNav) {
-    menuToggle.addEventListener('click', () => {
-      const open = siteNav.classList.toggle('is-open');
-      menuToggle.setAttribute('aria-expanded', String(open));
-    });
-
-    siteNav.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        siteNav.classList.remove('is-open');
-        menuToggle.setAttribute('aria-expanded', 'false');
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (modal && modal.classList.contains('is-open')) closeProductModal();
+      dropdowns.forEach((dd) => {
+        dd.classList.remove('is-open');
+        const t = dd.querySelector('.nav-dropdown__trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
       });
-    });
-  }
+    }
+  });
 
   /* ---------- 6. CORPORATE QUOTE FORM -> WHATSAPP & EMAIL ---------- */
   const quoteForm = document.getElementById('quoteForm');

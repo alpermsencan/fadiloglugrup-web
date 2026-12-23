@@ -4,25 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fadiloğlu Grup | İş Elbiseleri, Yangın Güvenliği ve Kamera Sistemleri</title>
-  <meta name="description" content="Fadiloğlu Grup; iş elbiseleri, medikal kıyafetler, iş güvenliği ekipmanları (KKD), yangın söndürme sistemleri ve 7/24 güvenlik kamera çözümlerinde kurumsal çözüm ortağınız." />
-  <meta property="og:title" content="Fadiloğlu Grup | Güven • Kalite • Çözüm" />
-  <meta property="og:description" content="İş elbiseleri, yangın güvenliği ve güvenlik kamera sistemlerinde kaliteli, güvenilir ve çözüm odaklı kurumsal hizmet." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://fadiloglugrup.com" />
+  <meta name="description" content="Fadiloğlu Grup; iş elbiseleri üretimi, yangın güvenliği ve kamera sistemlerinde kurumsal çözüm ortağınız." />
   <link rel="icon" href="assets/img/logo-emblem.jpg" type="image/jpeg" />
-
-  <!-- Executive Typography (Full Turkish latin-ext support) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Red+Hat+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css?v=20261223-5" />
+  <link rel="stylesheet" href="styles.css?v=20261223-6" />
 </head>
 <body>
-  <!-- STICKY EXECUTIVE NAVBAR -->
+  <!-- STICKY EXECUTIVE NAVBAR (EXACT SKETCH MENU ON DESKTOP & MOBILE) -->
   <header class="site-header" id="siteHeader">
     <div class="container site-header__inner">
-      <a class="brand-lockup" href="#ust" aria-label="Fadiloğlu Grup Ana Sayfa">
+      <a class="brand-lockup" href="index.html" aria-label="Fadiloğlu Grup Ana Sayfa">
         <img class="brand-lockup__emblem" src="assets/img/logo-emblem.jpg" alt="Fadiloğlu Grup Logo" width="44" height="44" />
         <span class="brand-lockup__text">
           <span class="brand-lockup__name">Fadiloğlu Grup</span>
@@ -31,29 +24,32 @@
       </a>
 
       <nav class="site-nav" id="siteNav" aria-label="Ana Menü">
-        <a href="#biz-kimiz">Biz Kimiz</a>
-        <a href="#faaliyet-alanlari">Faaliyet Alanları</a>
-        <a href="#urun-katalogu">Ürün Kataloğu</a>
-        <a href="#surec">Çalışma Süreci</a>
-        <a href="#iletisim">İletişim</a>
+        <a href="index.html" class="is-current">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Hizmetlerimiz
+            <svg class="nav-dropdown__chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="is-elbiseleri.html" role="menuitem"><span>İş Elbiseleri Üretimi</span><span>→</span></a>
+            <a href="yangin-guvenligi.html" role="menuitem"><span>Yangın Güvenliği</span><span>→</span></a>
+            <a href="kamera-sistemleri.html" role="menuitem"><span>Kamera Sistemleri</span><span>→</span></a>
+          </div>
+        </div>
+        <a href="katalog.html">Katalog</a>
+        <a href="iletisim.html">İletişim</a>
       </nav>
 
       <div class="header-actions">
         <a class="header-phone" href="tel:+905325196649">0532 519 66 49</a>
-        <a class="btn btn--gold btn--sm" href="#iletisim">Teklif Al</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="3" y1="7" x2="21" y2="7"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="17" x2="21" y2="17"></line>
-          </svg>
-        </button>
+        <a class="btn btn--gold btn--sm" href="iletisim.html">Teklif Al</a>
       </div>
     </div>
   </header>
-
-  <main id="ust">
-    <!-- EXECUTIVE HERO -->
+  <main>
     <section class="hero">
       <div class="container">
         <div class="hero__grid">
@@ -66,8 +62,8 @@
               Kurumsal iş kıyafetlerinden kişisel koruyucu donanımlara, yönetmeliklere uygun yangın söndürme sistemlerinden 7/24 güvenlik kameralarına kadar işletmenizin tüm ihtiyaçlarını tek merkezden karşılıyoruz.
             </p>
             <div class="hero__actions">
-              <a class="btn btn--gold" href="#urun-katalogu">Ürün Kataloğunu İncele</a>
-              <a class="btn btn--ghost-dark" href="https://wa.me/905325196649?text=Merhaba%2C%20Fadilo%C4%9Flu%20Grup%20%C3%BCr%C3%BCn%20ve%20hizmetleri%20hakk%C4%B1nda%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile Teklif Al</a>
+              <a class="btn btn--gold" href="is-elbiseleri.html">Hizmetlerimizi Keşfet</a>
+              <a class="btn btn--ghost-dark" href="iletisim.html">Teklif Alın</a>
             </div>
 
             <div class="hero__stats">
@@ -87,24 +83,24 @@
           </div>
 
           <div class="hero-mosaic">
-            <a class="mosaic-card mosaic-card--tall" href="#urun-katalogu" data-jump-category="is-elbiseleri">
-              <img src="assets/img/elb-is-gomlegi.jpg" alt="Fadiloğlu Grup Kurumsal İş Elbiseleri" />
+            <a class="mosaic-card mosaic-card--tall" href="is-elbiseleri.html">
+              <img src="assets/img/elb-is-gomlegi.jpg" alt="İş Elbiseleri Üretimi" />
               <div class="mosaic-card__label">
-                <span class="mosaic-card__title">İş Elbiseleri &amp; Medikal</span>
+                <span class="mosaic-card__title">İş Elbiseleri Üretimi</span>
                 <span class="mosaic-card__arrow">→</span>
               </div>
             </a>
 
-            <a class="mosaic-card mosaic-card--sq" href="#urun-katalogu" data-jump-category="yangin-guvenligi">
-              <img src="assets/img/yng-dolap.jpg" alt="Fadiloğlu Grup Yangın Güvenliği Sistemleri" />
+            <a class="mosaic-card mosaic-card--sq" href="yangin-guvenligi.html">
+              <img src="assets/img/yng-dolap-ayakli.jpg" alt="Yangın Güvenliği Sistemleri" />
               <div class="mosaic-card__label">
                 <span class="mosaic-card__title">Yangın Güvenliği</span>
                 <span class="mosaic-card__arrow">→</span>
               </div>
             </a>
 
-            <a class="mosaic-card mosaic-card--sq" href="#urun-katalogu" data-jump-category="kamera-sistemleri">
-              <img src="assets/img/kam-sistemler.jpg" alt="Fadiloğlu Grup Kamera Güvenlik Sistemleri" />
+            <a class="mosaic-card mosaic-card--sq" href="kamera-sistemleri.html">
+              <img src="assets/img/kam-guvenlik-kurulum.jpg" alt="Kamera Güvenlik Sistemleri" />
               <div class="mosaic-card__label">
                 <span class="mosaic-card__title">Kamera Sistemleri</span>
                 <span class="mosaic-card__arrow">→</span>
@@ -115,319 +111,93 @@
       </div>
     </section>
 
-    <!-- BİZ KİMİZ? -->
-    <section class="section section--white" id="biz-kimiz">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-visual">
-            <div class="about-banner-frame">
-              <img src="assets/img/brand-banner.jpg" alt="Fadiloğlu Grup — Güven, Kalite, Çözüm" />
-            </div>
-            <div class="about-quote-card">
-              <blockquote>“Güvenle büyüyor, kaliteyle fark yaratıyoruz.”</blockquote>
-            </div>
-          </div>
-
-          <div>
-            <span class="section-eyebrow">Kurumsal</span>
-            <h2 class="section-title" style="margin-bottom: 1.4rem;">Biz Kimiz?</h2>
-
-            <div class="about-copy">
-              <p>
-                Fadiloğlu Grup, iş elbiseleri, yangın güvenliği ve güvenlik kamera sistemleri alanlarında müşterilerine kaliteli, güvenilir ve çözüm odaklı hizmet sunmak amacıyla kurulmuştur.
-              </p>
-              <p>
-                İş dünyasının ihtiyaçlarını yakından takip ederek, doğru ürünleri doğru hizmet anlayışıyla müşterilerimizle buluşturmayı hedefliyoruz.
-              </p>
-              <p>
-                Kaliteyi, güveni ve müşteri memnuniyetini temel değerlerimiz olarak benimseyen firmamız; bireysel ve kurumsal müşterilerine uzun vadeli iş ortaklıkları sunmayı amaçlamaktadır.
-              </p>
-              <p>
-                Fadiloğlu Grup olarak yalnızca ürün satmayı değil, müşterilerimizin ihtiyaçlarına değer katan kalıcı çözümler üretmeyi önemsiyoruz.
-              </p>
-            </div>
-
-            <div class="about-pillars">
-              <div>
-                <h3 class="pillar-item__title">Standartlara Uygun Kalite</h3>
-                <p class="pillar-item__desc">Saha koşullarına dayanıklı kumaşlar, EN/CE ve TSE sertifikalı ekipmanlar.</p>
-              </div>
-              <div>
-                <h3 class="pillar-item__title">Doğru Projelendirme</h3>
-                <p class="pillar-item__desc">Her işletmenin ihtiyacına ve risk profiline uygun verimli çözümler.</p>
-              </div>
-              <div>
-                <h3 class="pillar-item__title">Uzun Vadeli Ortaklık</h3>
-                <p class="pillar-item__desc">Satış sonrası bakım, periyodik dolum ve kesintisiz teknik destek.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAALİYET ALANLARI -->
-    <section class="section section--platinum" id="faaliyet-alanlari">
+    <!-- 3 CORE SERVICES DIRECTORY -->
+    <section class="section section--platinum">
       <div class="container">
         <div class="section-head section-head--split">
           <div>
             <span class="section-eyebrow">Hizmetlerimiz</span>
-            <h2 class="section-title">Faaliyet Alanlarımız</h2>
+            <h2 class="section-title">İhtiyacınız Olan Grubu Seçin</h2>
           </div>
           <p class="section-lead" style="margin-top: 0;">
-            Dört ana ürün ve mühendislik hattında, bireysel işletmelerden büyük sanayi tesislerine kadar uçtan uca tedarik ve kurulum sağlıyoruz.
+            Karmaşadan uzak, doğrudan ilgilendiğiniz ürün grubunun sayfasına geçerek tüm modelleri inceleyebilirsiniz.
           </p>
         </div>
 
-        <div class="sectors-grid">
-          <article class="sector-card">
-            <div class="sector-card__media">
-              <img src="assets/img/elb-koleksiyon.jpg" alt="Kurumsal İş Elbiseleri ve Medikal Kıyafetler" loading="lazy" />
+        <div class="home-services-grid">
+          <a class="home-service-card" href="is-elbiseleri.html">
+            <div class="home-service-card__media">
+              <img src="assets/img/elb-is-yelegi-cok-cepli.jpg" alt="İş Elbiseleri Üretimi" loading="lazy" />
             </div>
-            <div class="sector-card__body">
-              <span class="sector-card__tag">Kurumsal Tekstil &amp; Medikal</span>
-              <h3 class="sector-card__title">İş Elbiseleri &amp; Medikal Kıyafetler</h3>
-              <p class="sector-card__text">
-                Softshell, polar, kışlık mont, reflektörlü yelek, kargo pantolon, tulum ile doktor, hemşire ve cerrahi formalarda kurumsal logo uygulamalı tedarik.
-              </p>
-              <button class="sector-card__link" type="button" data-jump-category="is-elbiseleri">Ürünleri İncele →</button>
+            <div class="home-service-card__body">
+              <span class="sector-card__tag">Tekstil · Medikal · KKD</span>
+              <h3 class="home-service-card__title">İş Elbiseleri Üretimi</h3>
+              <p class="home-service-card__text">İş yeleği, pantolon, polar, polo &amp; V yaka tişörtler, medikal formalar ve iş güvenliği ayakkabıları.</p>
+              <span class="sector-card__link">Ürünlere Git →</span>
             </div>
-          </article>
+          </a>
 
-          <article class="sector-card">
-            <div class="sector-card__media">
-              <img src="assets/img/kkd-ayakkabi-seri.jpg" alt="İş Güvenliği Ekipmanları ve Ayakkabılar" loading="lazy" />
+          <a class="home-service-card" href="yangin-guvenligi.html">
+            <div class="home-service-card__media">
+              <img src="assets/img/yng-sprinkler-sistem.jpg" alt="Yangın Güvenliği" loading="lazy" />
             </div>
-            <div class="sector-card__body">
-              <span class="sector-card__tag">Kişisel Koruyucu Donanım</span>
-              <h3 class="sector-card__title">İş Güvenliği Ekipmanları &amp; Ayakkabı</h3>
-              <p class="sector-card__text">
-                S1P/S3 iş güvenliği ayakkabıları, gaz ve toz maskeleri, koruyucu gözlük, kulaklık, paraşüt tipi emniyet kemeri ve iş eldivenleri.
-              </p>
-              <button class="sector-card__link" type="button" data-jump-category="is-guvenligi">Ürünleri İncele →</button>
-            </div>
-          </article>
-
-          <article class="sector-card">
-            <div class="sector-card__media">
-              <img src="assets/img/yng-pano-sondurme.jpg" alt="Yangın Güvenliği ve Söndürme Sistemleri" loading="lazy" />
-            </div>
-            <div class="sector-card__body">
+            <div class="home-service-card__body">
               <span class="sector-card__tag sector-card__tag--fire">Yangın Mühendisliği</span>
-              <h3 class="sector-card__title">Yangın Güvenliği Sistemleri</h3>
-              <p class="sector-card__text">
-                FM-200/Novec pano söndürme, yangın tüpleri ve dolum, yangın dolapları, sprinkler, vana, hidrant, algılama panelleri, pompa ve sertifikalı yangın kapıları.
-              </p>
-              <button class="sector-card__link" type="button" data-jump-category="yangin-guvenligi">Ürünleri İncele →</button>
+              <h3 class="home-service-card__title">Yangın Güvenliği</h3>
+              <p class="home-service-card__text">ESFR ve otomatik sprinkler sistemleri, ayaklı/dekoratif yangın dolapları, tüpler, pano söndürme ve algılama.</p>
+              <span class="sector-card__link">Ürünlere Git →</span>
             </div>
-          </article>
+          </a>
 
-          <article class="sector-card">
-            <div class="sector-card__media">
-              <img src="assets/img/kam-mobil-izleme.jpg" alt="Kamera ve 7/24 Güvenlik Sistemleri" loading="lazy" />
+          <a class="home-service-card" href="kamera-sistemleri.html">
+            <div class="home-service-card__media">
+              <img src="assets/img/kam-guvenlik-kurulum.jpg" alt="Kamera Sistemleri" loading="lazy" />
             </div>
-            <div class="sector-card__body">
-              <span class="sector-card__tag">Elektronik Güvenlik</span>
-              <h3 class="sector-card__title">Kamera &amp; Güvenlik Sistemleri</h3>
-              <p class="sector-card__text">
-                Dome, Bullet, PTZ ve panoramik kameralar, NVR/DVR kayıt sistemleri, telefon/tabletten 7/24 canlı izleme, keşif ve profesyonel montaj.
-              </p>
-              <button class="sector-card__link" type="button" data-jump-category="kamera-sistemleri">Ürünleri İncele →</button>
+            <div class="home-service-card__body">
+              <span class="sector-card__tag">7/24 Elektronik Güvenlik</span>
+              <h3 class="home-service-card__title">Kamera Sistemleri</h3>
+              <p class="home-service-card__text">Dome, Bullet, PTZ kameralar, DVR/NVR kayıt, telefon/tabletten canlı izleme, ücretsiz keşif ve kurulum.</p>
+              <span class="sector-card__link">Ürünlere Git →</span>
             </div>
-          </article>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ÜRÜN KATALOĞU -->
-    <section class="section section--white" id="urun-katalogu">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <span class="section-eyebrow">Dijital Katalog</span>
-            <h2 class="section-title">Ürün Kataloğumuz</h2>
-            <p class="section-lead">
-              İlgilendiğiniz kategoriye göre filtreleyin veya arama yapın. Herhangi bir ürüne tıklayarak teknik detayları görebilir ve doğrudan teklif alabilirsiniz.
-            </p>
-          </div>
-          <div>
-            <a class="btn btn--navy" href="assets/docs/Fadiloglu-Grup-Katalog.pdf" download="Fadiloglu-Grup-Katalog.pdf" target="_blank" rel="noopener">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              Kurumsal Kataloğu İndir (PDF)
-            </a>
-          </div>
-        </div>
-
-        <div class="catalog-toolbar">
-          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Ürün Kategorileri">
-            <button class="filter-tab is-active" type="button" data-category="all">Tümü</button>
-            <button class="filter-tab" type="button" data-category="is-elbiseleri">İş Elbiseleri</button>
-            <button class="filter-tab" type="button" data-category="medikal">Medikal</button>
-            <button class="filter-tab" type="button" data-category="is-guvenligi">İş Güvenliği &amp; Ayakkabı</button>
-            <button class="filter-tab" type="button" data-category="yangin-guvenligi">Yangın Güvenliği</button>
-            <button class="filter-tab" type="button" data-category="kamera-sistemleri">Kamera Sistemleri</button>
-          </div>
-
-          <div class="catalog-search">
-            <span class="catalog-search__icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-            </span>
-            <label class="sr-only" for="catalogSearchInput">Ürün Ara</label>
-            <input id="catalogSearchInput" type="search" placeholder="Ürün veya kategori ara..." autocomplete="off" />
-          </div>
-        </div>
-
-        <div class="catalog-meta" id="catalogMeta">Yükleniyor...</div>
-        <div class="product-grid" id="productGrid"></div>
-      </div>
-    </section>
-
-    <!-- ÇALIŞMA SÜRECİ -->
-    <section class="section process-band" id="surec">
+    <!-- COMPACT WORKFLOW BAND -->
+    <section class="section process-band">
       <div class="container">
         <div class="section-head section-head--split">
           <div>
             <span class="section-eyebrow">Nasıl Çalışıyoruz?</span>
             <h2 class="section-title">Kurumsal Çözüm Sürecimiz</h2>
           </div>
-          <p class="section-lead" style="margin-top: 0;">
-            Keşiften logo uygulamasına, montajdan periyodik bakıma kadar her adımı planlı ve şeffaf biçimde yönetiyoruz.
-          </p>
+          <div>
+            <a class="btn btn--gold btn--sm" href="katalog.html">PDF Kataloğu İncele</a>
+          </div>
         </div>
 
         <div class="process-grid">
           <div class="process-card">
             <span class="process-card__step">1</span>
             <h3 class="process-card__title">İhtiyaç &amp; Saha Analizi</h3>
-            <p class="process-card__desc">İşletmenizin sektörünü, personel sayısını, yangın risk sınıfını veya kamera ihtiyaçlarını birlikte belirliyoruz.</p>
+            <p class="process-card__desc">Sektörünüzü, personel sayınızı, yangın veya kamera ihtiyaçlarınızı birlikte analiz ediyoruz.</p>
           </div>
           <div class="process-card">
             <span class="process-card__step">2</span>
             <h3 class="process-card__title">Numune &amp; Projelendirme</h3>
-            <p class="process-card__desc">Doğru kumaş, doğru KKD standardı ve doğru sistem yerleşimiyle net ve bütçeye uygun teklif sunuyoruz.</p>
+            <p class="process-card__desc">Doğru kumaş, doğru KKD standardı ve doğru sistem yerleşimiyle şeffaf teklif sunuyoruz.</p>
           </div>
           <div class="process-card">
             <span class="process-card__step">3</span>
             <h3 class="process-card__title">Logo, Tedarik &amp; Montaj</h3>
-            <p class="process-card__desc">İş elbiselerinde kurumsal nakış/baskı uygulaması, yangın ve kamera sistemlerinde uzman ekip ile kurulum.</p>
+            <p class="process-card__desc">İş elbiselerinde kurumsal nakış/baskı; yangın ve kamera sistemlerinde anahtar teslim montaj.</p>
           </div>
           <div class="process-card">
             <span class="process-card__step">4</span>
             <h3 class="process-card__title">Satış Sonrası Destek</h3>
-            <p class="process-card__desc">Ek personel siparişleri, periyodik yangın tüpü bakımları ve teknik servisle yanınızda olmaya devam ediyoruz.</p>
+            <p class="process-card__desc">Ek siparişler, periyodik bakımlar ve teknik servisle uzun vadeli çözüm ortağınız kalıyoruz.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- İLETİŞİM & TEKLİF -->
-    <section class="section section--platinum" id="iletisim">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-panel">
-            <div>
-              <span class="section-eyebrow" style="color: var(--gold-400);">İletişim</span>
-              <h2>Projeniz İçin Hemen Teklif Alın</h2>
-              <p class="contact-panel__lead">
-                Toplu iş elbisesi siparişi, KKD tedariki, yangın güvenlik sistemi veya güvenlik kamerası keşfi için ekibimizle doğrudan iletişime geçebilirsiniz.
-              </p>
-
-              <div class="contact-list">
-                <div>
-                  <span class="contact-item__label">Telefon &amp; WhatsApp</span>
-                  <a class="contact-item__value" href="tel:+905325196649">0532 519 66 49</a>
-                </div>
-                <div>
-                  <span class="contact-item__label">E-posta</span>
-                  <a class="contact-item__value" href="mailto:info@fadiloglugrup.com">info@fadiloglugrup.com</a>
-                </div>
-                <div>
-                  <span class="contact-item__label">Web Sitesi</span>
-                  <a class="contact-item__value" href="https://fadiloglugrup.com" target="_blank" rel="noopener">www.fadiloglugrup.com</a>
-                </div>
-                <div>
-                  <span class="contact-item__label">Adres</span>
-                  <a class="contact-item__value" style="font-size: 0.96rem; line-height: 1.48; display: block;" href="https://www.google.com/maps/search/?api=1&query=Mehmet+Akif+Mahallesi+1.+K%C4%B1rlang%C4%B1%C3%A7+Sokak+No%3A60A+K%C3%BC%C3%A7%C3%BCk%C3%A7ekmece+%C4%B0stanbul" target="_blank" rel="noopener">
-                    Mehmet Akif Mahallesi, 1. Kırlangıç Sokak No:60A Daire:1, Küçükçekmece / İstanbul
-                  </a>
-                  <div class="contact-map-embed">
-                    <iframe
-                      title="Fadiloğlu Grup Konum Haritası — Küçükçekmece İstanbul"
-                      src="https://maps.google.com/maps?q=Mehmet%20Akif%20Mahallesi%201.%20K%C4%B1rlang%C4%B1%C3%A7%20Sokak%20No%3A60A%20K%C3%BC%C3%A7%C3%BCk%C3%A7ekmece%20%C4%B0stanbul&t=&z=16&ie=UTF8&iwloc=&output=embed"
-                      loading="lazy"
-                      referrerpolicy="no-referrer-when-downgrade"
-                      allowfullscreen>
-                    </iframe>
-                    <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&query=Mehmet+Akif+Mahallesi+1.+K%C4%B1rlang%C4%B1%C3%A7+Sokak+No%3A60A+K%C3%BC%C3%A7%C3%BCk%C3%A7ekmece+%C4%B0stanbul" target="_blank" rel="noopener">
-                      Google Haritalar’da Yol Tarifi Al →
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div style="display: flex; flex-direction: column; gap: 0.65rem;">
-              <a class="btn btn--whatsapp" href="https://wa.me/905325196649?text=Merhaba%2C%20Fadilo%C4%9Flu%20Grup%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener">
-                WhatsApp’tan Mesaj Gönder
-              </a>
-              <a class="btn btn--ghost-dark" href="mailto:info@fadiloglugrup.com?subject=Kurumsal%20Teklif%20Talebi">
-                E-posta Gönder (info@fadiloglugrup.com)
-              </a>
-            </div>
-          </div>
-
-          <form class="quote-form" id="quoteForm" novalidate>
-            <h3 class="quote-form__title">Kurumsal Teklif Formu</h3>
-            <p class="quote-form__sub">Formu doldurun; talebinizi WhatsApp veya <strong>info@fadiloglugrup.com</strong> e-posta adresimiz üzerinden ekibimize iletin.</p>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="fName">Ad Soyad *</label>
-                <input id="fName" name="name" type="text" required placeholder="Adınız ve soyadınız" />
-              </div>
-              <div class="form-group">
-                <label for="fCompany">Firma Adı</label>
-                <input id="fCompany" name="company" type="text" placeholder="Firma ünvanı (opsiyonel)" />
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="fPhone">Telefon Numarası *</label>
-                <input id="fPhone" name="phone" type="tel" required placeholder="05XX XXX XX XX" />
-              </div>
-              <div class="form-group">
-                <label for="fCategory">İlgilenilen Alan *</label>
-                <select id="fCategory" name="category" required>
-                  <option value="İş Elbiseleri & Medikal Kıyafetler">İş Elbiseleri &amp; Medikal Kıyafetler</option>
-                  <option value="İş Güvenliği Ekipmanları (KKD) & Ayakkabı">İş Güvenliği Ekipmanları (KKD) &amp; Ayakkabı</option>
-                  <option value="Yangın Güvenliği Sistemleri">Yangın Güvenliği Sistemleri</option>
-                  <option value="Kamera & Güvenlik Sistemleri">Kamera &amp; Güvenlik Sistemleri</option>
-                  <option value="Genel Kurumsal Tedarik">Birden Fazla / Genel Kurumsal Tedarik</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="fMessage">Talep Detayları *</label>
-              <textarea id="fMessage" name="message" rows="4" required placeholder="Ürün adedi, logo baskı/nakış talebi veya keşif yapılacak alan hakkında kısa bilgi..."></textarea>
-            </div>
-
-            <div class="form-actions">
-              <button class="btn btn--navy" type="submit">WhatsApp ile Gönder</button>
-              <button class="btn btn--gold" id="sendEmailQuoteBtn" type="button">E-posta ile Gönder</button>
-              <a class="btn btn--outline-light" href="tel:+905325196649">Hemen Ara</a>
-            </div>
-
-            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
-          </form>
         </div>
       </div>
     </section>
@@ -438,7 +208,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="brand-lockup" href="#ust">
+          <a class="brand-lockup" href="index.html">
             <img class="brand-lockup__emblem" src="assets/img/logo-emblem.jpg" alt="Fadiloğlu Grup" width="36" height="36" />
             <span class="brand-lockup__text">
               <span class="brand-lockup__name" style="color: #fff; font-size: 1rem;">Fadiloğlu Grup</span>
@@ -451,12 +221,14 @@
         </div>
 
         <div>
-          <h4 class="footer-heading">Hızlı Erişim</h4>
+          <h4 class="footer-heading">Sayfalar</h4>
           <ul class="footer-links">
-            <li><a href="#biz-kimiz">Biz Kimiz?</a></li>
-            <li><a href="#faaliyet-alanlari">Faaliyet Alanları</a></li>
-            <li><a href="#urun-katalogu">Ürün Kataloğu</a></li>
-            <li><a href="assets/docs/Fadiloglu-Grup-Katalog.pdf" download="Fadiloglu-Grup-Katalog.pdf" target="_blank" rel="noopener">PDF Katalog İndir</a></li>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="is-elbiseleri.html">İş Elbiseleri Üretimi</a></li>
+            <li><a href="yangin-guvenligi.html">Yangın Güvenliği</a></li>
+            <li><a href="kamera-sistemleri.html">Kamera Sistemleri</a></li>
+            <li><a href="katalog.html">Katalog (PDF)</a></li>
           </ul>
         </div>
 
@@ -465,6 +237,7 @@
           <ul class="footer-links">
             <li><a href="tel:+905325196649">0532 519 66 49</a></li>
             <li><a href="mailto:info@fadiloglugrup.com">info@fadiloglugrup.com</a></li>
+            <li><a href="iletisim.html">Teklif &amp; Konum</a></li>
             <li><a href="https://wa.me/905325196649" target="_blank" rel="noopener">WhatsApp Destek</a></li>
           </ul>
         </div>
@@ -505,6 +278,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261223-5"></script>
+  <script src="app.js?v=20261223-6"></script>
 </body>
 </html>
